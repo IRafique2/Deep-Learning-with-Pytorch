@@ -34,12 +34,6 @@ Before you begin, make sure you have the following:
 * **PyTorch 1.7+** (installation instructions are available on the [official PyTorch site](https://pytorch.org/get-started/locally/))
 * **NumPy, Pandas, Matplotlib, Scikit-learn** (for data handling and visualization)
 
-You can install all the required dependencies using:
-
-```bash
-pip install -r requirements.txt
-```
-
 ### Installation
 
 1. Clone this repository:
@@ -51,9 +45,6 @@ cd deep-learning-pytorch
 
 2. Install the required packages:
 
-```bash
-pip install -r requirements.txt
-```
 
 ### Running the Code
 
