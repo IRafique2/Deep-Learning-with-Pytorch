@@ -47,12 +47,6 @@ Ensure you have the following installed:
 * **NumPy**
 * **Matplotlib** (for visualizations)
 
-To install all the dependencies, you can use:
-
-```bash
-pip install -r requirements.txt
-```
-
 ### Running the Notebooks
 
 1. Clone this repository to your local machine:
@@ -79,9 +73,3 @@ jupyter notebook Linear_Regression_on_Fetch_California_Housing.ipynb
 ## Contributing
 
 We welcome contributions to enhance this repository! Feel free to fork the repository, create a new branch, and submit a pull request. Please ensure your contributions are well-documented and tested.
-
-
-
-
-
-Make sure to modify the GitHub URL and adjust other details as needed.
