@@ -77,10 +77,6 @@ This folder focuses on implementing RNNs for sequential data tasks, such as time
 
 We welcome contributions! If you'd like to improve the code or add new features, feel free to fork the repository, create a new branch, and submit a pull request. Please ensure that your changes are well-tested and documented.
 
-## License
-
-This repository is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## Contact
 
 For any questions or suggestions, feel free to open an issue on GitHub or contact the repository owner.
